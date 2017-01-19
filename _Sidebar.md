@@ -1,1 +1,2 @@
-hi
+[[Home]]
+[[test page]]
