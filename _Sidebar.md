@@ -1,2 +1,2 @@
-* [[Home#title2]]
+* [[Home#title2|home]]
  * [[test page]]
