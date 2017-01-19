@@ -1,2 +1,2 @@
 * [[Home]]
-** [[test page]]
+ * [[test page]]
